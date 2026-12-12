@@ -1,16 +1,20 @@
 ## Hi there 👋
 
-<!--
-**Siavash-monjezi/Siavash-monjezi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Siavash Monjezi
 
-Here are some ideas to get you started:
+BSc student in Civil and Environmental Engineering at Amirkabir University of Technology (Tehran Polytechnic), expected graduation 2027. I am interested in the intersection of transportation engineering, data analysis, and artificial intelligence, and in how data-driven methods and machine learning can help solve complex transportation problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Research interests
+- Transportation engineering
+- Traffic management and analysis
+- Artificial intelligence in transportation
+- Machine learning applications
+- Road user behaviour and mobility patterns
+
+## Skills
+- **Python:** pandas, matplotlib, seaborn, scikit-learn
+- **Data collection:** requests, Selenium, BeautifulSoup
+- **Currently learning:** machine learning and statistical learning methods
+
+## Contact
+Email: Siavashmonjezi003@gmail.com
